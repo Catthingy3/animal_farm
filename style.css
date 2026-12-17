@@ -1,0 +1,33 @@
+body {
+    background-color: #ff0000;
+    font-family: "Courier New", serif;
+    color: #e5ff00;
+    text-align: center;
+    font-size: 30px;
+}
+h1 {
+    color:rgb(227, 243, 1);
+    font-size: 60px
+}
+nav {
+    font-size: 40px;
+    
+}
+.eggtaxtext {
+    font-size: 20px;
+    width: 500px;
+    margin: auto;
+    background-color: #f85003;
+    color:black
+}
+.bottom-spacer {
+    padding-top: 10000px
+}
+.visittext {
+    display:block;
+    font-size: 30px;
+    width: 500px;
+    margin: auto;
+    
+    
+}
